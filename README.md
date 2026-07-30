@@ -80,4 +80,12 @@ A few directions feel natural from here, though none of them are committed to ye
 
 For now though, the version that exists does what it set out to do, it is a quiet, private place to write down a day, and it doesn't ask anything of you to let you do that.
 
-i wont make code public :)
+<div align="right">
+
+<img src="https://github.com/user-attachments/assets/7d2faa7f-b28e-4161-9bf8-ec6e561c72fb" width="300" />
+
+<br/>
+
+~ This Side Roy, Signing Of , Bye....
+
+</div>
