@@ -68,6 +68,8 @@ The app is organized around a small, fairly flat set of routes.
     /journal              the actual workspace, two pages side by side on desktop, one page on mobile
     /journal/settings      profile, privacy, storage, export and import, delete all, logout
 
+<img width="1197" height="572" alt="finalCTA" src="https://github.com/user-attachments/assets/85347f8f-63e5-458c-ad8a-38d5aff720ab" />
+
 ## What this buys you, and what it costs you
 
 Because there's no server anywhere in the picture, there's no database to breach and no account credentials to leak, the privacy claim on the landing page isn't really a marketing decision so much as a direct consequence of how the app is built. That is the tradeoff I was most willing to make going in.
